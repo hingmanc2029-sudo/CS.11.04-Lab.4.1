@@ -21,5 +21,6 @@ public class Main {
             }
         }
 
-        return balance == 0;
+        return paranthesis == 0;
     }
+}
